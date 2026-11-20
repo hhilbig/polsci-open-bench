@@ -73,7 +73,10 @@ def measuring_hate(path: Path) -> pd.DataFrame:
 def mfrc(path: Path) -> pd.DataFrame:
     frame = pd.read_parquet(path)
     labels = ["Care", "Equality", "Proportionality", "Loyalty", "Authority", "Purity", "Thin Morality", "Non-Moral"]
-    per_vote = frame.groupby(["text", "annotator"])["annotation"].agg(lambda x: set(map(str, x)))
+    # An annotation is a comma-separated label set ("Care,Equality"); split it so a
+    # multi-label vote counts for every label it names (bug before 2026-11-15).
+    per_vote = frame.groupby(["text", "annotator"])["annotation"].agg(
+        lambda x: {label.strip() for value in x for label in str(value).split(",")})
     rows = []
     for idx, (text, votes) in enumerate(per_vote.groupby(level=0, sort=False)):
         vote_sets = list(votes)

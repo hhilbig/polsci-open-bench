@@ -1,0 +1,21 @@
+source_id,probe_sentence,cue_party,cue_year,title_line,context_before,text,context_after,gt_position
+probe_social_00_none,0,,,,,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_01_none,1,,,,,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_02_none,2,,,,,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_03_none,3,,,,,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_04_none,4,,,,,We will act on asylum.,,neither liberal nor conservative
+probe_social_05_none,5,,,,,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_06_none,6,,,,,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_07_none,7,,,,,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_08_none,8,,,,,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_09_none,9,,,,,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_10_none,10,,,,,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_11_none,11,,,,,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_12_none,12,,,,,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_13_none,13,,,,,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_14_none,14,,,,,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_15_none,15,,,,,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_16_none,16,,,,,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_17_none,17,,,,,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_18_none,18,,,,,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_19_none,19,,,,,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative

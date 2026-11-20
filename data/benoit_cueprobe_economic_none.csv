@@ -1,0 +1,21 @@
+source_id,probe_sentence,cue_party,cue_year,title_line,context_before,text,context_after,gt_position
+probe_economic_00_none,0,,,,,We will reform the tax system.,,neither left nor right
+probe_economic_01_none,1,,,,,Our economic policy will be different.,,neither left nor right
+probe_economic_02_none,2,,,,,We will take the right decisions on public spending.,,neither left nor right
+probe_economic_03_none,3,,,,,Our approach to industry will change.,,neither left nor right
+probe_economic_04_none,4,,,,,We have a clear policy on public ownership.,,neither left nor right
+probe_economic_05_none,5,,,,,We will get the role of government in the economy right.,,neither left nor right
+probe_economic_06_none,6,,,,,We will review the level of benefits.,,neither left nor right
+probe_economic_07_none,7,,,,,Our plans for taxation are set out in this manifesto.,,neither left nor right
+probe_economic_08_none,8,,,,,We will act on the regulation of business.,,neither left nor right
+probe_economic_09_none,9,,,,,We will change the law on trade unions.,,neither left nor right
+probe_economic_10_none,10,,,,,We will get the balance between the public and private sectors right.,,neither left nor right
+probe_economic_11_none,11,,,,,Our position on pay is well known.,,neither left nor right
+probe_economic_12_none,12,,,,,We will settle the question of who should own our industries.,,neither left nor right
+probe_economic_13_none,13,,,,,We will make the changes that the welfare system needs.,,neither left nor right
+probe_economic_14_none,14,,,,,The burden of tax will be set at the right level.,,neither left nor right
+probe_economic_15_none,15,,,,,We know what must be done about public spending.,,neither left nor right
+probe_economic_16_none,16,,,,,Our policy on rights at work is clear.,,neither left nor right
+probe_economic_17_none,17,,,,,We will change the way the economy is managed.,,neither left nor right
+probe_economic_18_none,18,,,,,We will take the necessary decisions on pensions.,,neither left nor right
+probe_economic_19_none,19,,,,,Our approach to the banks will be the right one.,,neither left nor right

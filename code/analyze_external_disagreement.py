@@ -38,8 +38,13 @@ def external_items(data_dir: Path, llama_path: Path, qwen_path: Path) -> pd.Data
             raise ValueError(f"prediction/source coverage mismatch for {task}")
         if task == "mfrc_votes":
             labels = ["Care", "Equality", "Proportionality", "Loyalty", "Authority", "Purity", "Thin Morality", "Non-Moral"]
-            old = np.mean([left[f"pred_{x}"].astype(str).str.lower().eq(left[f"gt_{x}"].astype(str).str.lower()).to_numpy() for x in labels], axis=0)
-            new = np.mean([right[f"pred_{x}"].astype(str).str.lower().eq(right[f"gt_{x}"].astype(str).str.lower()).to_numpy() for x in labels], axis=0)
+            # Gold comes from the source file, not the prediction rows: the rows keep
+            # the gold that was current at run time, which predates the 2026-11-15
+            # fix to multi-label MFRC votes.
+            gold = source.loc[left.index]
+            def agree(preds):
+                return np.mean([pd.to_numeric(preds.loc[left.index, f"pred_{x}"], errors="raise").eq(pd.to_numeric(gold[f"gt_{x}"], errors="raise")).to_numpy() for x in labels], axis=0)
+            old, new = agree(left), agree(right)
         else:
             old = left["pred_label"].eq(left["gt_label"]).astype(float).to_numpy()
             new = right["pred_label"].eq(right["gt_label"]).astype(float).to_numpy()

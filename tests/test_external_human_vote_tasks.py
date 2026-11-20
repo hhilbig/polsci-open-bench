@@ -35,5 +35,25 @@ class ExternalHumanVoteTaskTests(unittest.TestCase):
             self.assertEqual(len(frame), 1000)
             self.assertFalse(frame["source_id"].duplicated().any())
 
+    def test_mfrc_multi_label_vote_counts_for_each_label(self):
+        # Before 2026-11-15 a vote "Care,Equality" counted for neither label.
+        sys.path.insert(0, str(ROOT / "code"))
+        import build_external_human_vote_tasks as builder
+        rows = [{"text": "t", "annotator": a, "annotation": v}
+                for a, v in [("a1", "Care,Equality"), ("a2", "Care"), ("a3", "Equality, Care")]]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "mfrc.parquet"
+            pd.DataFrame(rows).to_parquet(path)
+            original = builder.select
+            builder.select = lambda frame, id_col, n=1000: frame
+            try:
+                out = builder.mfrc(path).iloc[0]
+            finally:
+                builder.select = original
+        self.assertEqual(out["votes_Care"], 3)
+        self.assertEqual(out["votes_Equality"], 2)
+        self.assertEqual(out["gt_Equality"], 1)
+        self.assertEqual(out["gt_Authority"], 0)
+
 
 if __name__ == "__main__": unittest.main()

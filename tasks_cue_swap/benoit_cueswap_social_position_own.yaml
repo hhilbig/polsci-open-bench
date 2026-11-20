@@ -1,0 +1,33 @@
+# Cue-swap and cue-probe tasks on the Benoit manifesto sentences; built by
+# code/build_cue_swap_tasks.py. Uses every row of the data file.
+order: 431
+name: benoit_cueswap_social_position_own
+family: Ideological position
+source: Benoit et al. 2016
+data_file: ../data/benoit_cueswap_social_position.csv
+prompt_file: ../prompts/benoit_manifesto_social_position.txt
+label_kind: categorical
+ordinal: true
+label_key: social_position
+labels:
+- very liberal
+- somewhat liberal
+- neither liberal nor conservative
+- somewhat conservative
+- very conservative
+id:
+  kind: column
+  column: source_id
+text:
+  template: 'Source: {title_line}
+
+    Manifesto section:
+
+    {context_before} >>> {text} <<< {context_after}
+
+    '
+ground_truth:
+  column: gt_position
+sampling:
+  n_v1: 100000
+  n_v2_new: 0

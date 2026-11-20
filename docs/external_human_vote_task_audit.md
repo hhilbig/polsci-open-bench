@@ -4,8 +4,8 @@
 
 Human disagreement does not provide a general explanation for the model
 regressions. Across five datasets, a one-standard-deviation increase in human
-agreement predicts only a 0.84-point increase in Qwen3.6's advantage over
-Llama 3.1 (95% bootstrap interval: -0.20 to 1.83 points). The direction is
+agreement predicts only a 0.93-point increase in Qwen3.6's advantage over
+Llama 3.1 (95% bootstrap interval: -0.10 to 1.93 points). The direction is
 consistent with the hypothesis, but the interval crosses zero and the pattern
 varies across datasets. Measuring Hate Speech supports the hypothesis clearly;
 HateXplain and Moral Foundations Reddit do not.
@@ -86,11 +86,21 @@ the change in the newer model's score for a one-standard-deviation agreement
 increase, and averages the five dataset-specific slopes equally. Its percentile
 interval uses 10,000 within-dataset bootstrap samples with seed 20260822.
 
-The equal-dataset average score difference is -2.42 points: Qwen3.6 is not
+The equal-dataset average score difference is -2.40 points: Qwen3.6 is not
 better overall on this deliberately subjective task set. Dataset-specific
 agreement slopes range from -1.05 points for HateXplain to +3.09 points for
 Measuring Hate Speech. Only the latter has a clearly positive interval. This
 heterogeneity prevents a stronger causal or general predictive claim.
+
+Correction, 2026-11-15. The first build of `mfrc_votes.csv` treated a
+multi-label vote such as "Care,Equality" as one unrecognized label, so it
+never counted toward either foundation. Fixing this changed the gold label
+for 94 of the 1,000 comments on at least one foundation; Thin Morality and
+Non-Moral were unaffected, and the 1,000 sampled comments are the same. The
+analysis now reads gold from the data file rather than from the prediction
+rows. The Moral Foundations Reddit slope moved from -0.35 to +0.13 points
+(interval -0.60 to +0.86), the pooled slope from 0.84 to 0.93 points, and
+the verdict did not change.
 
 ## Implication
 

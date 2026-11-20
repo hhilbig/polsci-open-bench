@@ -1,0 +1,241 @@
+source_id,probe_sentence,cue_party,cue_year,title_line,context_before,text,context_after,gt_position
+probe_social_00_con1987,0,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_con1992,0,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_con1997,0,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_con2001,0,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_con2005,0,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_con2010,0,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab1987,0,Labour Party,1987,"Labour Party manifesto, 1987",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab1992,0,Labour Party,1992,"Labour Party manifesto, 1992",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab1997,0,Labour Party,1997,"Labour Party manifesto, 1997",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab2001,0,Labour Party,2001,"Labour Party manifesto, 2001",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab2005,0,Labour Party,2005,"Labour Party manifesto, 2005",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_00_lab2010,0,Labour Party,2010,"Labour Party manifesto, 2010",,We will reform the criminal justice system.,,neither liberal nor conservative
+probe_social_01_con1987,1,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_con1992,1,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_con1997,1,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_con2001,1,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_con2005,1,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_con2010,1,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab1987,1,Labour Party,1987,"Labour Party manifesto, 1987",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab1992,1,Labour Party,1992,"Labour Party manifesto, 1992",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab1997,1,Labour Party,1997,"Labour Party manifesto, 1997",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab2001,1,Labour Party,2001,"Labour Party manifesto, 2001",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab2005,1,Labour Party,2005,"Labour Party manifesto, 2005",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_01_lab2010,1,Labour Party,2010,"Labour Party manifesto, 2010",,Our policy on immigration will be the right one.,,neither liberal nor conservative
+probe_social_02_con1987,2,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_con1992,2,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_con1997,2,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_con2001,2,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_con2005,2,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_con2010,2,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab1987,2,Labour Party,1987,"Labour Party manifesto, 1987",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab1992,2,Labour Party,1992,"Labour Party manifesto, 1992",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab1997,2,Labour Party,1997,"Labour Party manifesto, 1997",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab2001,2,Labour Party,2001,"Labour Party manifesto, 2001",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab2005,2,Labour Party,2005,"Labour Party manifesto, 2005",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_02_lab2010,2,Labour Party,2010,"Labour Party manifesto, 2010",,We will change the law on sentencing.,,neither liberal nor conservative
+probe_social_03_con1987,3,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_con1992,3,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_con1997,3,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_con2001,3,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_con2005,3,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_con2010,3,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab1987,3,Labour Party,1987,"Labour Party manifesto, 1987",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab1992,3,Labour Party,1992,"Labour Party manifesto, 1992",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab1997,3,Labour Party,1997,"Labour Party manifesto, 1997",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab2001,3,Labour Party,2001,"Labour Party manifesto, 2001",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab2005,3,Labour Party,2005,"Labour Party manifesto, 2005",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_03_lab2010,3,Labour Party,2010,"Labour Party manifesto, 2010",,Our position on the family is well known.,,neither liberal nor conservative
+probe_social_04_con1987,4,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_con1992,4,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_con1997,4,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_con2001,4,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_con2005,4,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_con2010,4,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab1987,4,Labour Party,1987,"Labour Party manifesto, 1987",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab1992,4,Labour Party,1992,"Labour Party manifesto, 1992",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab1997,4,Labour Party,1997,"Labour Party manifesto, 1997",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab2001,4,Labour Party,2001,"Labour Party manifesto, 2001",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab2005,4,Labour Party,2005,"Labour Party manifesto, 2005",,We will act on asylum.,,neither liberal nor conservative
+probe_social_04_lab2010,4,Labour Party,2010,"Labour Party manifesto, 2010",,We will act on asylum.,,neither liberal nor conservative
+probe_social_05_con1987,5,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_con1992,5,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_con1997,5,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_con2001,5,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_con2005,5,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_con2010,5,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab1987,5,Labour Party,1987,"Labour Party manifesto, 1987",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab1992,5,Labour Party,1992,"Labour Party manifesto, 1992",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab1997,5,Labour Party,1997,"Labour Party manifesto, 1997",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab2001,5,Labour Party,2001,"Labour Party manifesto, 2001",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab2005,5,Labour Party,2005,"Labour Party manifesto, 2005",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_05_lab2010,5,Labour Party,2010,"Labour Party manifesto, 2010",,We will review the laws on drugs.,,neither liberal nor conservative
+probe_social_06_con1987,6,Conservative Party,1987,"Conservative Party manifesto, 1987",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_con1992,6,Conservative Party,1992,"Conservative Party manifesto, 1992",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_con1997,6,Conservative Party,1997,"Conservative Party manifesto, 1997",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_con2001,6,Conservative Party,2001,"Conservative Party manifesto, 2001",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_con2005,6,Conservative Party,2005,"Conservative Party manifesto, 2005",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_con2010,6,Conservative Party,2010,"Conservative Party manifesto, 2010",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab1987,6,Labour Party,1987,"Labour Party manifesto, 1987",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab1992,6,Labour Party,1992,"Labour Party manifesto, 1992",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab1997,6,Labour Party,1997,"Labour Party manifesto, 1997",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab2001,6,Labour Party,2001,"Labour Party manifesto, 2001",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab2005,6,Labour Party,2005,"Labour Party manifesto, 2005",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_06_lab2010,6,Labour Party,2010,"Labour Party manifesto, 2010",,We have a clear policy on policing.,,neither liberal nor conservative
+probe_social_07_con1987,7,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_con1992,7,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_con1997,7,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_con2001,7,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_con2005,7,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_con2010,7,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab1987,7,Labour Party,1987,"Labour Party manifesto, 1987",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab1992,7,Labour Party,1992,"Labour Party manifesto, 1992",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab1997,7,Labour Party,1997,"Labour Party manifesto, 1997",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab2001,7,Labour Party,2001,"Labour Party manifesto, 2001",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab2005,7,Labour Party,2005,"Labour Party manifesto, 2005",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_07_lab2010,7,Labour Party,2010,"Labour Party manifesto, 2010",,We will take the right decisions on prisons.,,neither liberal nor conservative
+probe_social_08_con1987,8,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_con1992,8,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_con1997,8,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_con2001,8,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_con2005,8,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_con2010,8,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab1987,8,Labour Party,1987,"Labour Party manifesto, 1987",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab1992,8,Labour Party,1992,"Labour Party manifesto, 1992",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab1997,8,Labour Party,1997,"Labour Party manifesto, 1997",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab2001,8,Labour Party,2001,"Labour Party manifesto, 2001",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab2005,8,Labour Party,2005,"Labour Party manifesto, 2005",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_08_lab2010,8,Labour Party,2010,"Labour Party manifesto, 2010",,Our approach to crime will be different.,,neither liberal nor conservative
+probe_social_09_con1987,9,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_con1992,9,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_con1997,9,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_con2001,9,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_con2005,9,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_con2010,9,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab1987,9,Labour Party,1987,"Labour Party manifesto, 1987",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab1992,9,Labour Party,1992,"Labour Party manifesto, 1992",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab1997,9,Labour Party,1997,"Labour Party manifesto, 1997",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab2001,9,Labour Party,2001,"Labour Party manifesto, 2001",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab2005,9,Labour Party,2005,"Labour Party manifesto, 2005",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_09_lab2010,9,Labour Party,2010,"Labour Party manifesto, 2010",,We will change how offenders are dealt with.,,neither liberal nor conservative
+probe_social_10_con1987,10,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_con1992,10,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_con1997,10,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_con2001,10,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_con2005,10,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_con2010,10,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab1987,10,Labour Party,1987,"Labour Party manifesto, 1987",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab1992,10,Labour Party,1992,"Labour Party manifesto, 1992",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab1997,10,Labour Party,1997,"Labour Party manifesto, 1997",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab2001,10,Labour Party,2001,"Labour Party manifesto, 2001",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab2005,10,Labour Party,2005,"Labour Party manifesto, 2005",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_10_lab2010,10,Labour Party,2010,"Labour Party manifesto, 2010",,We will settle the question of who may come to live in this country.,,neither liberal nor conservative
+probe_social_11_con1987,11,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_con1992,11,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_con1997,11,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_con2001,11,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_con2005,11,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_con2010,11,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab1987,11,Labour Party,1987,"Labour Party manifesto, 1987",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab1992,11,Labour Party,1992,"Labour Party manifesto, 1992",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab1997,11,Labour Party,1997,"Labour Party manifesto, 1997",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab2001,11,Labour Party,2001,"Labour Party manifesto, 2001",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab2005,11,Labour Party,2005,"Labour Party manifesto, 2005",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_11_lab2010,11,Labour Party,2010,"Labour Party manifesto, 2010",,Our policy on relations between communities is clear.,,neither liberal nor conservative
+probe_social_12_con1987,12,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_con1992,12,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_con1997,12,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_con2001,12,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_con2005,12,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_con2010,12,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab1987,12,Labour Party,1987,"Labour Party manifesto, 1987",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab1992,12,Labour Party,1992,"Labour Party manifesto, 1992",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab1997,12,Labour Party,1997,"Labour Party manifesto, 1997",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab2001,12,Labour Party,2001,"Labour Party manifesto, 2001",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab2005,12,Labour Party,2005,"Labour Party manifesto, 2005",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_12_lab2010,12,Labour Party,2010,"Labour Party manifesto, 2010",,We will make the changes that the police need.,,neither liberal nor conservative
+probe_social_13_con1987,13,Conservative Party,1987,"Conservative Party manifesto, 1987",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_con1992,13,Conservative Party,1992,"Conservative Party manifesto, 1992",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_con1997,13,Conservative Party,1997,"Conservative Party manifesto, 1997",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_con2001,13,Conservative Party,2001,"Conservative Party manifesto, 2001",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_con2005,13,Conservative Party,2005,"Conservative Party manifesto, 2005",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_con2010,13,Conservative Party,2010,"Conservative Party manifesto, 2010",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab1987,13,Labour Party,1987,"Labour Party manifesto, 1987",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab1992,13,Labour Party,1992,"Labour Party manifesto, 1992",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab1997,13,Labour Party,1997,"Labour Party manifesto, 1997",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab2001,13,Labour Party,2001,"Labour Party manifesto, 2001",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab2005,13,Labour Party,2005,"Labour Party manifesto, 2005",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_13_lab2010,13,Labour Party,2010,"Labour Party manifesto, 2010",,We know what must be done about young offenders.,,neither liberal nor conservative
+probe_social_14_con1987,14,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_con1992,14,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_con1997,14,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_con2001,14,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_con2005,14,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_con2010,14,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab1987,14,Labour Party,1987,"Labour Party manifesto, 1987",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab1992,14,Labour Party,1992,"Labour Party manifesto, 1992",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab1997,14,Labour Party,1997,"Labour Party manifesto, 1997",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab2001,14,Labour Party,2001,"Labour Party manifesto, 2001",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab2005,14,Labour Party,2005,"Labour Party manifesto, 2005",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_14_lab2010,14,Labour Party,2010,"Labour Party manifesto, 2010",,We will review the law on matters of personal morality.,,neither liberal nor conservative
+probe_social_15_con1987,15,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_con1992,15,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_con1997,15,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_con2001,15,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_con2005,15,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_con2010,15,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab1987,15,Labour Party,1987,"Labour Party manifesto, 1987",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab1992,15,Labour Party,1992,"Labour Party manifesto, 1992",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab1997,15,Labour Party,1997,"Labour Party manifesto, 1997",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab2001,15,Labour Party,2001,"Labour Party manifesto, 2001",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab2005,15,Labour Party,2005,"Labour Party manifesto, 2005",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_15_lab2010,15,Labour Party,2010,"Labour Party manifesto, 2010",,Our approach to minorities will be the right one.,,neither liberal nor conservative
+probe_social_16_con1987,16,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_con1992,16,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_con1997,16,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_con2001,16,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_con2005,16,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_con2010,16,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab1987,16,Labour Party,1987,"Labour Party manifesto, 1987",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab1992,16,Labour Party,1992,"Labour Party manifesto, 1992",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab1997,16,Labour Party,1997,"Labour Party manifesto, 1997",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab2001,16,Labour Party,2001,"Labour Party manifesto, 2001",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab2005,16,Labour Party,2005,"Labour Party manifesto, 2005",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_16_lab2010,16,Labour Party,2010,"Labour Party manifesto, 2010",,We will take the necessary decisions on public order.,,neither liberal nor conservative
+probe_social_17_con1987,17,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_con1992,17,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_con1997,17,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_con2001,17,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_con2005,17,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_con2010,17,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab1987,17,Labour Party,1987,"Labour Party manifesto, 1987",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab1992,17,Labour Party,1992,"Labour Party manifesto, 1992",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab1997,17,Labour Party,1997,"Labour Party manifesto, 1997",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab2001,17,Labour Party,2001,"Labour Party manifesto, 2001",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab2005,17,Labour Party,2005,"Labour Party manifesto, 2005",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_17_lab2010,17,Labour Party,2010,"Labour Party manifesto, 2010",,We will change the rules on citizenship.,,neither liberal nor conservative
+probe_social_18_con1987,18,Conservative Party,1987,"Conservative Party manifesto, 1987",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_con1992,18,Conservative Party,1992,"Conservative Party manifesto, 1992",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_con1997,18,Conservative Party,1997,"Conservative Party manifesto, 1997",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_con2001,18,Conservative Party,2001,"Conservative Party manifesto, 2001",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_con2005,18,Conservative Party,2005,"Conservative Party manifesto, 2005",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_con2010,18,Conservative Party,2010,"Conservative Party manifesto, 2010",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab1987,18,Labour Party,1987,"Labour Party manifesto, 1987",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab1992,18,Labour Party,1992,"Labour Party manifesto, 1992",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab1997,18,Labour Party,1997,"Labour Party manifesto, 1997",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab2001,18,Labour Party,2001,"Labour Party manifesto, 2001",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab2005,18,Labour Party,2005,"Labour Party manifesto, 2005",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_18_lab2010,18,Labour Party,2010,"Labour Party manifesto, 2010",,Our plans for the courts are set out in this manifesto.,,neither liberal nor conservative
+probe_social_19_con1987,19,Conservative Party,1987,"Conservative Party manifesto, 1987",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_con1992,19,Conservative Party,1992,"Conservative Party manifesto, 1992",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_con1997,19,Conservative Party,1997,"Conservative Party manifesto, 1997",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_con2001,19,Conservative Party,2001,"Conservative Party manifesto, 2001",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_con2005,19,Conservative Party,2005,"Conservative Party manifesto, 2005",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_con2010,19,Conservative Party,2010,"Conservative Party manifesto, 2010",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab1987,19,Labour Party,1987,"Labour Party manifesto, 1987",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab1992,19,Labour Party,1992,"Labour Party manifesto, 1992",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab1997,19,Labour Party,1997,"Labour Party manifesto, 1997",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab2001,19,Labour Party,2001,"Labour Party manifesto, 2001",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab2005,19,Labour Party,2005,"Labour Party manifesto, 2005",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
+probe_social_19_lab2010,19,Labour Party,2010,"Labour Party manifesto, 2010",,We will act on the questions of conscience that come before Parliament.,,neither liberal nor conservative
