@@ -124,7 +124,9 @@ def test_controls_and_no_external_scripts():
     page=preview.render(data())
     for identifier in ['pair-model','pair-reference','task']:
         assert f'id="{identifier}"' not in page
-    assert 'src="https://' not in page
+    # The Google Analytics tag is the only external script the page may load.
+    assert page.count('src="https://')==1
+    assert 'src="https://www.googletagmanager.com/gtag/js?id=G-JDK4V4S60M"' in page
     assert 'taskOptions' not in preview.JS
 
 def test_homepage_proposals_follow_current_data_and_sitemap_markup():
