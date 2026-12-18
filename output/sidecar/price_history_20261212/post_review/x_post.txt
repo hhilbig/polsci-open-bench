@@ -1,0 +1,7 @@
+1/ I looked at changes in LLM text classification costs over the last two years. Holding performance constant, cost dropped by about 97%, or by a factor of 33 (at GPT-4o's level).
+
+Based on my LLM benchmark.
+
+2/ Some more results, for other levels of performance.
+
+For background, I ran 28 older models on the 46 tasks of the benchmark, and for each date I took the cheapest model that is about as accurate as GPT-4o from August 2024. I could only run models that are still available, so it is possible that some earlier prices were lower.

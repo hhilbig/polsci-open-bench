@@ -1,0 +1,13 @@
+model,model_id,release_date,date_basis
+claude-haiku-5.5,anthropic/claude-haiku-5.5,2026-10-07,openrouter_created
+claude-opus-5,anthropic/claude-opus-5,2026-07-24,openrouter_created
+claude-opus-5.5,anthropic/claude-opus-5.5,2026-09-22,openrouter_created
+claude-sonnet-5,anthropic/claude-sonnet-5,2026-06-30,openrouter_created
+claude-sonnet-5.5,anthropic/claude-sonnet-5.5,2026-09-28,openrouter_created
+deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017,2026-10-17,openrouter_created
+gemini-3.1-flash-lite,google/gemini-3.1-flash-lite,2026-05-07,openrouter_created
+gemini-3.8-flash,google/gemini-3.8-flash,2026-09-02,openrouter_created
+gemini-4-argon,google/gemini-4-argon,2026-10-13,openrouter_created
+glm-5.3,z-ai/glm-5.3,2026-08-18,openrouter_created
+gpt-6-luna,openai/gpt-6-luna,2026-09-22,openrouter_created
+gpt-6.1-sol,openai/gpt-6.1-sol,2026-09-29,openrouter_created
