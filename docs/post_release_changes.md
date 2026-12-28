@@ -109,7 +109,7 @@ promotes the expanded task and model set into one public 34-task benchmark.
 - [x] README updated for the 34-task release.
 - [x] Task inventory refreshed.
 - [x] Output schema updated for all 34 tasks.
-- [x] Twitter/X thread draft saved in [`docs/twitter_thread.md`](twitter_thread.md).
+- [x] Twitter/X thread drafted.
 - [x] Appendix tables kept in the PDF.
 
 ## 2026-09-18: Audit fixes

@@ -92,7 +92,6 @@ Then check:
 - [`docs/schema.md`](schema.md)
 - [`docs/reproduce.md`](reproduce.md)
 - [`docs/prompts_provenance.md`](prompts_provenance.md)
-- [`docs/twitter_thread.md`](twitter_thread.md)
 - [`docs/post_release_changes.md`](post_release_changes.md)
 
 The public docs should report the same task count, model count, main F1
