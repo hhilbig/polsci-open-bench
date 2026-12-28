@@ -117,3 +117,9 @@ output/embeddings/
 .playwright-cli/
 output/playwright/
 output/sidecar/refresh_20261106_release_33/robustness/*.p*
+
+# Internal working files (agent instructions, to-do list, status notes)
+AGENTS.md
+CLAUDE.md
+TODO.md
+docs/status.md

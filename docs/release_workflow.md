@@ -89,7 +89,6 @@ quarto render output/report_pdf.qmd --to pdf
 Then check:
 
 - [`README.md`](../README.md)
-- [`docs/status.md`](status.md)
 - [`docs/schema.md`](schema.md)
 - [`docs/reproduce.md`](reproduce.md)
 - [`docs/prompts_provenance.md`](prompts_provenance.md)
