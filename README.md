@@ -3,18 +3,26 @@
 Code, tasks and results for the
 [Political Science LLM Benchmark](https://www.hannohilbig.com/llm-benchmark/).
 
-This is a benchmark of 43 models, among them 21 open-weight and 22 API, on a
-total of 33 political science coding tasks. I use 100 texts per task, scored
-against human labels. Human scoring was done by the original authors of the
-tasks. I compare model performance using mean F1. Claude Opus 5 scores highest
-here. The best open-weight model is MiMo V2.6 Flash. Differences between models
-are typically small but do vary by task. The full results are below.
+This is a benchmark of 25 models, among them 13 open-weight and 12 API, on a
+total of 46 political science coding tasks. I use 100 texts per task (50 for the
+six tasks with the longest texts), scored against human labels. Human scoring
+was done by the original authors of the tasks. I compare model performance using
+mean F1. Gemini 4 Argon scores highest here. The best open-weight model is
+Gemma 4 31B (W4A16). Differences between models are typically small but do vary
+by task. The full results are below.
 
 - Results, costs and methods: [hannohilbig.com/llm-benchmark](https://www.hannohilbig.com/llm-benchmark/)
-- Release data: [`output/sidecar/refresh_20261106_release_33/`](output/sidecar/refresh_20261106_release_33)
-- Tasks: [`tasks/`](tasks), sources in [`docs/prompts_provenance.md`](docs/prompts_provenance.md)
+- Release data: [`output/sidecar/release_20261119_tasks46/`](output/sidecar/release_20261119_tasks46)
+- Tasks: [`tasks_ext_v2_20261114/`](tasks_ext_v2_20261114), sources in [`docs/prompts_provenance.md`](docs/prompts_provenance.md)
 
-## Earlier release
+## Earlier releases
+
+November 6, 2026: 43 models on 33 tasks
+
+- Data: [`output/sidecar/refresh_20261106_release_33/`](output/sidecar/refresh_20261106_release_33), tasks in [`tasks/`](tasks)
+- Not directly comparable to the current release
+
+First release
 
 - [Report (PDF)](output/report_pdf.pdf): 6 local Ollama models and 4 API models
 - 293 to 500 items per task; unusable answers excluded from F1
