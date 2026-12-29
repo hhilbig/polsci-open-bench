@@ -1,0 +1,7 @@
+model,launch_in,launch_out,cost_launch_list,cost_used,source
+gpt-4o-2024-08-06,2.5,10.0,2.649345625872499,2.3334033271288948,"OpenAI list price, unchanged since launch (aggregators; no launch announcement found)"
+gpt-4.1,2.0,8.0,2.135699860400186,2.059444858073532,"OpenAI launch price, April 14 2025 (TechCrunch, S. Willison)"
+gpt-5,1.25,10.0,1.5709376454164727,1.161385295486275,"OpenAI launch price, August 7 2025 (S. Willison, TechCrunch)"
+deepseek-v3-0324,0.27,1.1,0.275598194509074,0.25496719404374135,"DeepSeek first-party price, aggregator only; unverified"
+deepseek-v3.1,0.27,1.1,0.2764604234527687,0.176937436016752,unverified; assumed same as V3
+glm-4.6,0.6,2.2,0.6162749651000464,0.20260426244765065,Z.ai first-party price (several aggregators citing Z.ai docs)
