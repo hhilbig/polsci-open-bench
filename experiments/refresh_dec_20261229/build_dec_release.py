@@ -63,8 +63,17 @@ PAST_LABELS = {
 
 
 def complete_api(model):
+    """Both stages collected and at least 99% of the remainder's requests answered.
+
+    A run cut short (for example by the API key's spending limit) leaves fewer
+    answered calls than requests and is left out until it is resumed."""
     root = EXTRA_API[model][0]
-    return all((root / model / stage / "predictions.csv").exists() for stage in ("pilot", "remainder"))
+    if not all((root / model / stage / "predictions.csv").exists() for stage in ("pilot", "remainder")):
+        return False
+    stage = root / model / "remainder"
+    wanted = json.loads((stage / "state.json").read_text())["n_requests"]
+    answered = sum('"response"' in line for line in (stage / "calls.jsonl").read_text().splitlines())
+    return answered >= 0.99 * wanted
 
 
 def load_predictions():
