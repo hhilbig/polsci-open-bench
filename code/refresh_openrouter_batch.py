@@ -26,6 +26,7 @@ Usage:
 """
 import argparse
 import hashlib
+import http.client as http_client
 import json
 import math
 import subprocess
@@ -341,7 +342,9 @@ def run_sync(key, model, stage, requests, reserved, cap):
                     return {"custom_id": r["custom_id"], "no_balance": error}
                 if e.code != 429 and e.code < 500:
                     break
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError,
+                    http_client.HTTPException, OSError) as e:
+                # A reset or closed connection is transient too; it must not end the whole run.
                 error = f"{type(e).__name__}: {str(e)[:300]}"
             if attempt < SYNC_RETRIES:
                 time.sleep(min(300, 15 * 2 ** attempt))
