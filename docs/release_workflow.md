@@ -1,14 +1,35 @@
 # Release Workflow
 
-Last updated: 2026-05-18
+Last updated: 2027-01-01
 
-The current public release is the 34-task benchmark described in the PDF report.
-The report is the authoritative narrative artifact; the checked-in CSVs,
-figures, tables, prompts, and manifests support that report.
+The current public release is `tasks46_20261119`: 25 models on 46 tasks, dated
+November 19, 2026. Its results are published on the
+[benchmark page](https://www.hannohilbig.com/llm-benchmark/).
 
-## Public Release Files
+## Current Release
 
-The public benchmark files live directly under `output/`:
+- Data: [`output/sidecar/release_20261119_tasks46/`](../output/sidecar/release_20261119_tasks46)
+- Tasks: [`tasks_ext_v2_20261114/`](../tasks_ext_v2_20261114)
+- Release build:
+  [`build_ext_release.py`](../experiments/task_ext_20261114/build_ext_release.py)
+- Page config:
+  [`benchmark_page_tasks46.yaml`](../experiments/benchmark_page_tasks46.yaml),
+  selected with the `BENCHMARK_PAGE_CONFIG` environment variable
+- Page build: [`docs/update_benchmark_page.md`](update_benchmark_page.md)
+
+The release build reads item-level predictions that are not in the repository,
+so it does not run on a fresh clone.
+
+## First Release (Earlier)
+
+The rest of this file is the workflow for the first release, which covered 34
+tasks (33 since `halterman_ccc_protest` was held out on 2026-09-18). The PDF
+report is the authoritative account of that release; the checked-in CSVs,
+figures, tables, prompts, and manifests support it.
+
+## First-Release Files
+
+The files of the first release live directly under `output/`:
 
 - [`output/predictions.csv`](../output/predictions.csv)
 - [`output/summary.csv`](../output/summary.csv)
@@ -17,7 +38,7 @@ The public benchmark files live directly under `output/`:
 - [`output/summary_batched_local_b10.csv`](../output/summary_batched_local_b10.csv)
 - [`output/report_pdf.pdf`](../output/report_pdf.pdf)
 
-The task and model definitions live in:
+Its task and model definitions live in:
 
 - [`tasks/`](../tasks)
 - [`models/`](../models)
@@ -94,8 +115,9 @@ Then check:
 - [`docs/prompts_provenance.md`](prompts_provenance.md)
 - [`docs/post_release_changes.md`](post_release_changes.md)
 
-The public docs should report the same task count, model count, main F1
-terminology, and batching terminology as the PDF report.
+Statements about the first release should use the same task count, model count,
+main F1 terminology, and batching terminology as the PDF report. Statements about
+the current release should match `output/sidecar/release_20261119_tasks46/`.
 
 ## arXiv Checklist
 

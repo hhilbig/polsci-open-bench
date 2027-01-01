@@ -3,16 +3,29 @@
 Detailed setup, model pulls, report dependencies, custom-task support, and
 instructions for adding a new task.
 
+## Which release this covers
+
+The commands below rerun the first release: the tasks in `tasks/`, the models in
+`models/` and the PDF report. The current release (25 models on 46 tasks,
+November 19, 2026) was built separately, with the scripts in
+[`experiments/task_ext_20261114/`](../experiments/task_ext_20261114) and the
+tasks in [`tasks_ext_v2_20261114/`](../tasks_ext_v2_20261114). Its aggregate
+results are in
+[`output/sidecar/release_20261119_tasks46/`](../output/sidecar/release_20261119_tasks46).
+The item-level predictions it was computed from are not in the repository, so it
+cannot be rebuilt from a fresh clone.
+
 ## Verified local tooling
 
-The current release was verified locally with:
+The first release was verified locally with:
 
 - `Python 3.14.3`
 - `R 4.5.2`
 - `Quarto 1.9.27`
 
-The checked-in benchmark outputs were produced on Apple Silicon with Ollama
-0.19.0 and the hardware noted in the README.
+The first-release outputs (`output/predictions.csv`, `output/summary.csv` and
+their batched versions) were produced on Apple Silicon with Ollama 0.19.0 and the
+hardware noted under [Ollama (local)](#ollama-local).
 
 ## Python environment
 
@@ -30,9 +43,11 @@ The serial and batched benchmark runners depend on the packages in
 
 ## Task manifests
 
-Built-in benchmark tasks live in YAML manifests under [`tasks/`](../tasks).
+The tasks that the runners load by default live in YAML manifests under
+[`tasks/`](../tasks).
 The generated task-count inventory is [`docs/task_inventory.md`](task_inventory.md):
-it records the 34 task manifests (33 active tasks and one held out) and output coverage.
+it records the 34 manifests in `tasks/` (33 active tasks and one held out), their
+output coverage, and the 46 tasks of the current release.
 
 You can also run a custom task without editing core code by supplying either:
 
@@ -95,11 +110,11 @@ quarto render output/report_pdf.qmd
 
 ### Ollama (local)
 
-The benchmark was run with Ollama 0.19.0 on Apple Silicon (M2 Pro, 32 GB
+The first release was run with Ollama 0.19.0 on Apple Silicon (M2 Pro, 32 GB
 unified memory). Most local manifests use `Q4_K_M`; `gemma4:26b` uses its
 published local Ollama tag.
 
-Pull the six local models used in the checked-in release benchmark:
+Pull the six local models used in the first release:
 
 ```bash
 ollama pull gemma4:26b

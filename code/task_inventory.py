@@ -12,6 +12,8 @@ import yaml
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 DOC_PATH = REPO / "docs" / "task_inventory.md"
+CURRENT_TASK_DIR = "tasks_ext_v2_20261114"
+CURRENT_RELEASE_DIR = "output/sidecar/release_20261119_tasks46"
 
 
 def _rel(path: Path, repo: Path) -> str:
@@ -83,6 +85,17 @@ def _count_csv(path: Path, batch_size: int | None = None) -> dict | None:
     }
 
 
+def _current_release_rows(repo: Path) -> list[dict]:
+    """Manifests of the tasks that are scored in the current release."""
+    with (repo / CURRENT_RELEASE_DIR / "tasks.csv").open(newline="") as handle:
+        released = {row["task"] for row in csv.DictReader(handle)}
+    rows = [row for row in _manifest_rows(repo, CURRENT_TASK_DIR) if row["name"] in released]
+    missing = released - {row["name"] for row in rows}
+    if missing:
+        raise ValueError(f"No manifest in {CURRENT_TASK_DIR}/ for: {sorted(missing)}")
+    return rows
+
+
 def _coverage_rows(repo: Path) -> list[dict]:
     rows = []
     specs = [
@@ -137,6 +150,7 @@ def _manifest_table(rows: list[dict]) -> list[str]:
 
 def render_markdown(repo: Path = REPO) -> str:
     tasks = _manifest_rows(repo, "tasks")
+    current = _current_release_rows(repo)
 
     lines: list[str] = [
         "# Task Inventory",
@@ -155,17 +169,30 @@ def render_markdown(repo: Path = REPO) -> str:
             ["Category", "Directory", "Count", "Meaning"],
             [
                 [
-                    "Public benchmark tasks",
+                    "Current release",
+                    f"`{CURRENT_TASK_DIR}/`",
+                    str(len(current)),
+                    f"Tasks scored in `{CURRENT_RELEASE_DIR}/`.",
+                ],
+                [
+                    "Earlier releases",
                     "`tasks/`",
                     str(len(tasks)),
-                    "Public 34-task benchmark manifests.",
+                    "Manifests of the first release; one task is held out since 2026-09-18.",
                 ],
             ],
         )
     )
-    lines.extend(["", "## Task Families", ""])
+    lines.extend(["", "## Current Release: Task Families", ""])
+    lines.extend(_family_table(current))
+    lines.extend(["", "## Current Release: Tasks", ""])
+    lines.append(f"The files in `{CURRENT_TASK_DIR}/` are links to the manifests below.")
+    lines.append("")
+    lines.extend(_manifest_table(current))
+
+    lines.extend(["", "## Earlier Releases: Task Families", ""])
     lines.append(
-        "These are source/task-manifest families. The report also groups tasks into "
+        "These are source/task-manifest families of the tasks in `tasks/`. The report also groups tasks into "
         "five broader annotation types for figures and appendix tables."
     )
     lines.append("")
@@ -173,7 +200,7 @@ def render_markdown(repo: Path = REPO) -> str:
 
     coverage = _coverage_rows(repo)
     if coverage:
-        lines.extend(["", "## Output Coverage", ""])
+        lines.extend(["", "## First Release: Output Coverage", ""])
         lines.append(
             "`output/predictions_batched.csv` contains the raw prompt-batched runs. "
             "`output/summary_batched.csv` also includes copied `batch_size == 1` "
@@ -200,7 +227,7 @@ def render_markdown(repo: Path = REPO) -> str:
             )
         )
 
-    lines.extend(["", "## Tasks", ""])
+    lines.extend(["", "## Earlier Releases: Tasks", ""])
     lines.extend(_manifest_table(tasks))
     lines.append("")
     return "\n".join(lines)
