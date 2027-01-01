@@ -1,25 +1,57 @@
 # Public Release Notes
 
-Last updated: 2026-09-18
+Last updated: 2027-01-01
 
 > Change history now lives in [`CHANGELOG.md`](../CHANGELOG.md), which is the
 > authoritative record of task-set, gold-label, prompt and metric changes.
 > This file describes the current release state; it is not a second log.
 
-This note summarizes the current public release state. The report is the
-authoritative narrative artifact; the repository stores the data, prompts,
-summaries, figures, and reproduction instructions that support it.
-
 ## Current Release
 
-- The public benchmark covers 34 political science classification tasks.
+The current release is `tasks46_20261119`, dated November 19, 2026.
+
+- It covers 25 models, 13 open-weight and 12 API, on 46 political science coding
+  tasks.
+- Every model codes the same 4,298 texts: 100 per task, 50 for the six tasks
+  with the longest texts, and 99 for two tasks that each lost one text to
+  provider moderation.
+- Results, costs and methods are on the
+  [benchmark page](https://www.hannohilbig.com/llm-benchmark/). The PDF report
+  describes the first release, not this one.
+- Release data:
+  [`output/sidecar/release_20261119_tasks46/`](../output/sidecar/release_20261119_tasks46).
+  It holds aggregate metrics only, without texts or item-level predictions.
+- Tasks: [`tasks_ext_v2_20261114/`](../tasks_ext_v2_20261114), listed in
+  [`docs/task_inventory.md`](task_inventory.md).
+
+## Earlier Releases
+
+- November 6, 2026: 43 models on 33 tasks, in
+  [`output/sidecar/refresh_20261106_release_33/`](../output/sidecar/refresh_20261106_release_33).
+- September 2026: 31 models on 33 tasks, in
+  [`output/sidecar/refresh_20260910_release_33/`](../output/sidecar/refresh_20260910_release_33).
+- First release, May 18, 2026: described in the rest of this file.
+
+None of these is directly comparable to the current release.
+
+# First Release (Earlier)
+
+Everything below describes the first release and its maintenance up to
+September 18, 2026. "Current" and "public" in these sections refer to that
+release. One of its 34 tasks, `halterman_ccc_protest`, has been held out since
+2026-09-18, so the report and `output/summary.csv` now cover 33 tasks; the
+34-task counts describe the release before that change.
+
+## Scope Of The First Release
+
+- The release covered 34 political science classification tasks.
 - The serial benchmark covers 10 models: 6 local open-weight models and 4
   commercial API models.
 - The serial grid is complete: 34 tasks x 10 models = 340 task-model pairs.
 - The release includes 164,250 serial model-item classifications.
 - The local prompt-batching grid is complete for the six local models with 10
   items per prompt: 34 tasks x 6 models = 204 task-model pairs.
-- The main public report is [`output/report_pdf.pdf`](../output/report_pdf.pdf).
+- The report for this release is [`output/report_pdf.pdf`](../output/report_pdf.pdf).
 
 ## Main Artifacts
 
@@ -61,13 +93,13 @@ scored for a small number of items. The redacted tokens are incidental contact
 strings rather than classification signal, so the effect on F1, accuracy, and
 MCC is negligible. Predictions were not regenerated.
 
-## What Changed Since The Earlier Release
+## What Changed Before The First Release
 
-The earlier public repository described a smaller benchmark. The current release
-promotes the expanded task and model set into one public 34-task benchmark.
+The earlier public repository described a smaller benchmark. The first release
+promoted the expanded task and model set into one public 34-task benchmark.
 
-- The task set now contains 34 task manifests under [`tasks/`](../tasks).
-- The model set now contains six local Ollama models and four API models:
+- The task set contained 34 task manifests under [`tasks/`](../tasks).
+- The model set contained six local Ollama models and four API models:
   OpenAI, Anthropic, and DeepSeek.
 - The serial prediction and summary files were rebuilt for the full 34-task
   grid.
@@ -79,7 +111,7 @@ promotes the expanded task and model set into one public 34-task benchmark.
   "items" rather than "texts" where the unit is a benchmark row, and "10 items
   per prompt" rather than shorthand batching notation.
 
-## Result Notes
+## Result Notes (34 Tasks)
 
 - Local models match or exceed API performance on 10 of 34 tasks when comparing
   the best local and best API model within each task.
@@ -98,12 +130,12 @@ promotes the expanded task and model set into one public 34-task benchmark.
 - Provider Batch API mode is different from prompt batching. Provider Batch API
   changes request processing and billing; prompt batching places several items
   into one model call.
-- Granite 4.1 8B is not part of the current nine-model benchmark. It was tabled
+- Granite 4.1 8B is not part of the ten-model first release. It was tabled
   after a completed run showed an elevated parse-error rate.
 - The benchmark studies prompt-based classification. It is not a replacement for
   supervised baselines when large labeled datasets exist.
 
-## Release Checklist
+## Release Checklist (First Release)
 
 - [x] Report PDF rebuilt.
 - [x] README updated for the 34-task release.
@@ -160,7 +192,8 @@ legacy-metric model means, and the correction moves the fitted intercept from
 corrected metric is a deliberate analysis decision, not a side effect of a
 scoring fix, and has not been made.
 
-**The report PDF has not been rebuilt.** Its prose quotes model means that the
+**The report PDF had not been rebuilt at this point.** It was rebuilt later; see
+[`CHANGELOG.md`](../CHANGELOG.md). Its prose quotes model means that the
 correction moves, and paper text is not edited without explicit approval. Figures
 and appendix tables in `output/figures/` and `output/tables/` have been rebuilt.
 
@@ -181,7 +214,8 @@ values at load time without regenerating a cleaned CSV from a source archive.
 | `halterman_keith_bfrs` | Removes the source header telling the model to write the bare label "with no other text", which contradicted the prompt's own JSON-output block. | Yes |
 | `halterman_keith_cmp` | Same header removal. | Yes |
 
-No v2 predictions have been generated yet.
+No v2 predictions had been generated as of 2026-09-18. The current release scores
+v2 versions of all five tasks.
 
 ### Open
 

@@ -12,7 +12,43 @@ Two conventions hold throughout:
   reproduces it exactly.
 - **A change that moves a published number says so, with the number.**
 
-## Unreleased (decided 2026-11-14) Task set and scoring for the next release
+## 2026-11-19 Release `tasks46_20261119`: 25 models on 46 tasks
+
+This is the current release. Its numbers are new and do not replace earlier
+ones: the tasks, texts and many of the models differ from the November 6
+release (43 models on 33 tasks), so the two are not directly comparable. Data:
+`output/sidecar/release_20261119_tasks46/`.
+
+- Models. 13 open-weight and 12 API models. Gemini 4 Argon has the highest mean
+  F1 (0.703); the best open-weight model is Gemma 4 31B (W4A16) at 0.694.
+- Tasks. 46 tasks from `tasks_ext_v2_20261114/`. 24 of them are corrected (v2)
+  versions of tasks in `tasks/`; the other 22 are new to the benchmark. The ten
+  tasks in `tasks/` that are not in this release are
+  `agoraspeech_criticism_agenda`, `brandt_political_relevance`,
+  `burnham_polnli_entailment`, `burnham_polnli_event_entailment`,
+  `chae_semeval_stance`, `gilardi_relevance`, `halterman_ccc_protest` (held out
+  since 2026-09-18), `haunss_papea_claims`, `haunss_papea_fgz_forms` and
+  `osnabruegge_cross_domain_topic`. The folder also holds
+  `lemens_gallego_tweet_position`, a numeric-score task that has no F1 and is
+  not in the release; its three-class version is.
+- Texts. 4,298 per model: 100 per task, 50 for the six tasks with the longest
+  texts, and 99 for `bestvater_wm_stance` and `twitcivility_impoliteness`, which
+  each lost one text that OpenRouter's moderation flagged for the Anthropic
+  models.
+- Scoring. Mean F1 with equal weight per task. Macro F1 leaves out classes with
+  no gold item in the sample, and ASSASSINATION in `halterman_keith_bfrs` (see
+  the next entry). Malformed answers and failed requests count as incorrect.
+- **Intervals corrected the same day.** The item-resampling intervals first
+  committed were too low on tasks with rare classes, because a class counted as
+  zero whenever a bootstrap draw left out all of its gold items. They were
+  rebuilt; means, ranks and task-resampling intervals did not change.
+- Checks on this release: `docs/contamination_timing_check.md` and
+  `docs/subgroup_analysis.md`.
+
+## 2026-11-14 Task set and scoring decisions for the next release
+
+These took effect in release `tasks46_20261119` (entry above). The text below is
+as decided on 2026-11-14.
 
 No published number changes: the frozen panels keep their task set and metric.
 

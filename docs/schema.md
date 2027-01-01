@@ -1,5 +1,33 @@
 # Output schema contract
 
+This file covers two sets of outputs: the aggregate files of the current release
+(25 models on 46 tasks, November 19, 2026), and the files that the benchmark
+runners write to `output/`, which hold the results of the first release.
+
+## Current release files
+
+These are in
+[`output/sidecar/release_20261119_tasks46/`](../output/sidecar/release_20261119_tasks46).
+They hold aggregate metrics only; item-level predictions are not published.
+
+| File | One row per | Main columns |
+|---|---|---|
+| `models.csv` | model (25) | `mean_task_f1`, its intervals, `malformed`, `access` (`open` or `api`), `run_dates`, `cost_usd_upper`, `settings` |
+| `tasks.csv` | model and task (1,150) | `category`, `n`, `headline_f1`, `accuracy`, `mcc`, `malformed`, item intervals |
+| `classes.csv` | model, task and label (8,375) | `support`, `predicted_support`, `f1`, `precision`, `recall`, `accuracy`, `mcc` |
+| `categories.csv` | model and task category (125) | `tasks`, `mean_task_f1` and its intervals |
+| `pairs.csv` | ordered pair of models (600) | `model`, `reference`, `difference` in mean F1 and its intervals |
+| `release.json` | | The same tables plus `manifest` and `task_definitions` |
+
+`item_ci_low` and `item_ci_high` are 95% intervals from resampling texts within
+each task; `task_ci_low` and `task_ci_high` resample tasks. Malformed answers
+count as incorrect here, unlike in the first release, where they are left out of
+F1. The scoring rule is stated in `manifest.scoring` in `release.json`.
+
+The sections below describe the runner outputs in `output/`.
+
+## Runner outputs
+
 The benchmark writes two raw prediction files and three summary files to
 `output/`. The intended schema is defined by the live task manifests in
 [`tasks/`](../tasks). Model-level summary semantics are defined by the live
@@ -42,7 +70,8 @@ Latency contract:
 - New backends and custom runners should preserve this field so downstream users
   can compare runtime, not just classification accuracy.
 
-Active task label columns:
+Label columns for the 34 tasks in `tasks/` (`halterman_ccc_protest` is held out
+but still has rows in the predictions file):
 
 | Task | Label kind | Prediction / ground-truth columns |
 |---|---|---|
@@ -136,7 +165,8 @@ for backward compatibility. It is defined as:
 
 - positive-class F1 for binary tasks
 - mean per-label F1 for multi-binary tasks
-- macro F1 across the task label set for categorical tasks
+- macro F1 across the labels with at least one gold item in the sample, for
+  categorical tasks (see the 2026-09-18 entry in [`CHANGELOG.md`](../CHANGELOG.md))
 
 Use `headline_f1` to reproduce the report. `avg_f1` is a lower-level summary of
 the row's label-specific `f1_*` columns. The two often match for categorical
@@ -183,9 +213,12 @@ batch-size-1 predictions.
 Subset view of `summary_batched.csv` used for the local 10-item prompt
 comparison. It includes:
 
-- `batch_size == 10` rows for the five local models across all 34 tasks;
-- `batch_size == 1` baseline rows for all nine serial models; and
-- the same columns as `summary_batched.csv`.
+- `batch_size == 10` rows for the six local models across all 34 tasks of the
+  first release; and
+- `batch_size == 1` baseline rows for all ten serial models.
+
+Its columns are those of `summary_batched.csv` plus three label columns for the
+held-out `halterman_ccc_protest`.
 
 This file is convenient for local speed and reliability plots. For the raw
 10-item prompt outputs, use `output/predictions_batched.csv`.
