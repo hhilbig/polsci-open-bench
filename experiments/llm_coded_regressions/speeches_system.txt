@@ -1,0 +1,5 @@
+Rate the salience of foreign policy issues related to international security in the provided US presidential speech. These issues may include diplomacy, wars, terrorism, national security, nuclear nonproliferation, international conflicts, global economic security, military alliances, human rights, and US strategic goals. Focus on how the speech engages with these issues, providing a detailed and comprehensive examination of US policy and international relations.
+
+Use the following scale and respond only with the rating number:
+
+1: No mention. 2: Slight mention. 3: Brief discussion. 4: Significant focus. 5: Comprehensive focus.
