@@ -65,6 +65,19 @@ No published number changes: the frozen panels keep their task set and metric.
   next release's task list leaves them out. Fixes for 25 tasks are in `tasks_v2/`; see
   `docs/task_quality_audit_20261114.md` and `docs/prompts_provenance.md`.
 
+## 2026-11-06 Release `refresh_20261106`: 43 models on 33 tasks
+
+An earlier release; the current one is `tasks46_20261119` (entry above). Data:
+`output/sidecar/refresh_20261106_release_33/`.
+
+- Adds 12 models to the September panel: 11 API models and one open-weight model,
+  MiMo V2.6 Flash, which ran on more than one GPU. The release covers 22 API and
+  21 open-weight models.
+- The 33 tasks and the 3,300 texts per model are those of the September panel.
+  The mean F1 of each of its 31 models is unchanged.
+- Claude Opus 5 stays first (0.714). The best of the added models is Claude Opus
+  5.5 (0.702).
+
 ## 2026-10-19 Corrected claims, chance baselines, constrained-decoding data
 
 No score changes. Several sentences in the README, report and page compared
