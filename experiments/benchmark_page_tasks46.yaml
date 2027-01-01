@@ -1,12 +1,14 @@
-# Draft page for the November task pool: 25 models on 46 tasks (2026-11-19).
+# Page config for the current release: 25 models on 46 tasks (2026-11-19).
 #
-# Not published. Build it with the config override, after building the release
+# On the public page since 2026-11-19. Build it with the config override, after
+# building the release
 # with experiments/task_ext_20261114/build_ext_release.py:
 #   export BENCHMARK_PAGE_CONFIG=experiments/benchmark_page_tasks46.yaml
 #   python3 code/update_benchmark_page.py figures
 #   python3 code/update_benchmark_page.py page
-# The `release` step of update_benchmark_page.py builds the November release and
-# does not apply here. The published page still uses experiments/benchmark_page.yaml.
+# The `release` step of update_benchmark_page.py builds the November 6 release
+# and does not apply here. That release uses experiments/benchmark_page.yaml, which
+# is still the default config.
 schema_version: 1
 page_id: tasks46_20261119
 inputs:
